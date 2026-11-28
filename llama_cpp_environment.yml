@@ -1,0 +1,4 @@
+name: llama_cpp
+channels:
+  - defaults
+prefix: /home/roberto/anaconda3/envs/llama_cpp
