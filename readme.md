@@ -1469,7 +1469,7 @@ plt.tight_layout()
 
 
 The term frequency - inverse document frequency (TF-IDF)-based method was a strong baseline. This underlines the importance 
-of explicitl aligning with human labels here. The zero-shot learning approaches performed worse than the TD-IDF baseline. This was likely due to 
+of explicitly aligning with human labels here. The zero-shot learning approaches performed worse than the TD-IDF baseline. This was likely due to 
 a misalignment with the particular numeric rankings of human assesors. When examples of these labels were also provided to the LLM, 
 it was able to adjust and better match the labels. A divide-and-conquer approach in which the essay is evaluated along a few dimensions resulted 
 on the LLM significanly improving over the TD-IDF baseline (see "Few shot with features" subplot). Besides the numerical accuracy reported here, all LLM assesments are better distributed along the 1 to 6 range as opposed to TD-IDF that assigned predictions almost exclusively on the 3 to 5 range. Relatedly, the few-shot learning algorithms erroneous predictions are numerically close to the true class (e.g., 4 or 2 instead of 3).
