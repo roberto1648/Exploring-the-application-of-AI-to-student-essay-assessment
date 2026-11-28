@@ -1,6 +1,6 @@
 # Exploring the application of AI to student essay assesment
 
-Apply a general-purpose LLM to the scoring of open-ended student essays and see how could it be aligned with human scoring.
+Apply a general-purpose LLM to the scoring of open-ended student essays and see how it could be aligned with human scoring.
 
 # Outline
 
